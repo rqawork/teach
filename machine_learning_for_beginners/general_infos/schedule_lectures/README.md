@@ -21,9 +21,9 @@
 |26.11.2026  (Thu) | PCA & KMeans (Dimensionality reduction, clustering) |
 |03.12.2026  (Thu) | Simple ANNs (Feedforward networks, activation functions, basic training) |
 |10.12.2026  (Thu) | Gaussian Processes (Kernels, conditional distributions) |
-|17.12.2026  (Thu) | Design of Experiments (DoE, random design, active learning, bayesian optimization) |
+|17.12.2026  (Thu) | RODRIGO ILL! No Design of Experiments today (DoE, random design, active learning, bayesian optimization) |
 |07.01.2027  (Thu) | Extra exercises / projects (Tutor: Subhash) |
-|14.01.2027  (Thu) | Extra exercises / projects |
+|14.01.2027  (Thu) | Design of Experiments (DoE, random design, active learning, bayesian optimization) |
 |21.01.2027  (Thu) | Revision / General ML projects |
 |28.01.2027  (Thu) | Final ML Exam / Presentations |
 |04.02.2027  (Thu) | Final ML Exam / Presentations |

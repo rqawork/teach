@@ -18,4 +18,4 @@ You can either download/read selected content using the three links below or sim
 
 #### [Temporary files for training](./pareto_bo_DEMO.zip)
 
-###### `Last update: 15-Dec-2026`
+###### `Last update: 16-Dec-2026`
