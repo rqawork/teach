@@ -35,9 +35,9 @@
 | 11.12.2026 (Fri) | Files (+ extra exercises) |
 | 14.12.2026 (Mon) | Matplotlib / Rodrigo ill - No lecture! |
 | 18.12.2026 (Fri) | ChatGPT + Matplotlib(+ extra exercises) |
-| 21.12.2026 (Mon) | Matplotlib / Python in script mode | 
+| 21.12.2026 (Mon) | Python in script mode / Git | 
 | 08.01.2027 (Fri) | Python Projects I / Syntax — Tutors: Aadim & Subhash |
-| 11.01.2027 (Mon) | Python Projects I / Syntax — Tutors: Aadim & Subhash |
+| 11.01.2027 (Mon) | Matplotlib + exercises |
 | 15.01.2027 (Fri) | Python Projects II: Robots! (Tutors: Aadim & Subhash) |
 | 18.01.2027 (Mon) | Python Projects II Robots! (Tutors: Aadim & Subhash) |
 | 22.01.2027 (Fri) | Revision / General Projects |
